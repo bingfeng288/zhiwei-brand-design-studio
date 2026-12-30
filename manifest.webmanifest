@@ -1,0 +1,31 @@
+{
+  "name": "杭州市西湖区智微品牌设计工作室",
+  "short_name": "智微工作室",
+  "lang": "zh-CN",
+  "start_url": "/?utm_source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#102a2b",
+  "theme_color": "#102a2b",
+  "description": "品牌设计、网站设计与搭建、域名注册和上线、软件测试。深圳办公，远程服务各地客户。",
+  "icons": [
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
